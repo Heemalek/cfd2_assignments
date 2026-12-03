@@ -5,8 +5,8 @@ from Poisson1D import Mesh1D, PoissonSpectralElement1D
 
 x0 = 0.0  # domain start
 x1 = 1.0  # domain end
-N = 5
-p = 1 
+N = 100
+p = 2 
 q = 0
 
 f_func = lambda x: 4*np.pi**2 * np.sin(2*np.pi * x);

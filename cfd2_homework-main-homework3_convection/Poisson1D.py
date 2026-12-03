@@ -243,7 +243,7 @@ class PoissonSpectralElement1D:
             for i in np.arange(Np):
                 for j in np.arange(Np):
                     self.Ke[e, i, j] = np.sum((1./self.mesh.J[e, :])*dpsi[i, :] * alpha_func(self.mesh.x[e, :]) * (1./self.mesh.J[e, :])*dpsi[j, :] * self.mesh.w * self.mesh.J[e, :]);                    
-                    self.Ke[e, i, j] += np.sum(c * psi[i, :] * (1./self.mesh.J[e, :])*dpsi[j, :] * self.mesh.w * self.mesh.J[e, :]);
+                    self.Ke[e, i, j] += np.sum(c * psi[i, :] * (1./self.mesh.J[e, :])*dpsi[j, :] * self.mesh.w * self.mesh.J[e, :]); #adding poisson terms to stiffness matrix
 
             # Element load vector
             f_e = f_func(self.mesh.x[e, :]);

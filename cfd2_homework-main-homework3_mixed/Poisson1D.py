@@ -264,7 +264,7 @@ class PoissonSpectralElement1D:
             phi_L2 = self.mesh.basis.evaluateLagrangeBasis(self.mesh.Gaussnodes, self.mesh.GLnodes);
 
             # Element stiffness matrix
-            for i in np.arange(Np):
+            for i in np.arange(Np): 
                 for j in np.arange(Np):
                     self.Ke00[e, i, j] = np.sum(psi_H1[i, :] * psi_H1[j, :] * self.mesh.w * self.mesh.J[e, :]);
                 for k in np.arange(Nq):

@@ -7,7 +7,7 @@ x0 = 0.0  # domain start
 x1 = 1.0  # domain end
 N = 1
 p = 6
-q = 4
+q = 5
 element_boundaries = np.linspace(x0, x1, N + 1);
 
 mesh = Mesh1D(element_boundaries = element_boundaries, p = p, q = q);
